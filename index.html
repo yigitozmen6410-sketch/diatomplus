@@ -337,5 +337,17 @@ details[open] .chev{transform:rotate(180deg)}
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && m.classList.contains('open')) kapat(); });
 })();
 </script>
+  <!-- Trendyol tıklama dönüşümü -->
+<script>
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a');
+    if (link && link.href && link.href.indexOf('trendyol.com') !== -1) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18589755517/xkzMCIHF0sYdEP3QpKBF',
+        'transport_type': 'beacon'
+      });
+    }
+  });
+</script>
 </body>
 </html>
